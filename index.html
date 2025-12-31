@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>OBS Anket Doldurucu</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding: 50px; background: #f4f4f9; }
+        .button {
+            display: inline-block;
+            padding: 15px 25px;
+            font-size: 18px;
+            cursor: move; /* Sürüklenebilir olduğunu belirtir */
+            background-color: #007bff;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .instructions { margin-top: 30px; color: #555; line-height: 1.6; }
+        code { background: #eee; padding: 2px 5px; }
+    </style>
+</head>
+<body>
+
+    <h1>🚀 OBS Anket Doldurma Botu</h1>
+    <p>Anketleri saniyeler içinde doldurmak için aşağıdaki düğmeyi kullanın.</p>
+
+    <a class="button" href="javascript:(function(){const inputs=document.querySelectorAll('input[type=%22radio%22]');let c=0;inputs.forEach(i=>{if(i.value==%225%22||i.id.includes(%225%22)){i.click();c++}});const iframes=document.querySelectorAll('iframe');iframes.forEach(f=>{try{const fd=f.contentDocument||f.contentWindow.document;fd.querySelectorAll('input[type=%22radio%22]').forEach(i=>{if(i.value==%225%22||i.id.includes(%225%22)){i.click();c++}})}catch(e){}});alert(c+' soru işaretlendi. Kontrol edip kaydetmeyi unutma!');})();">
+        ANKETİ DOLDUR (Beni Yer İmlerine Sürükle)
+    </a>
+
+    <div class="instructions">
+        <h3>Nasıl Kullanılır?</h3>
+        <p>1. Yukarıdaki mavi düğmeyi farenizle tutup <strong>Yer İmleri Çubuğuna</strong> (Tarayıcının üst kısmı) sürükleyip bırakın.</p>
+        <p>2. Üniversite OBS sistemine girin ve anket sayfasını açın.</p>
+        <p>3. Yer imlerine eklediğiniz <strong>"ANKETİ DOLDUR"</strong> düğmesine tıklayın.</p>
+        <p>4. İşte bu kadar! Tüm sorular 5 puan olarak işaretlenecektir.</p>
+    </div>
+
+</body>
+</html>
